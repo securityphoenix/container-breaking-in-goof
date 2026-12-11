@@ -1,0 +1,22 @@
+{
+  "platform": "linux/arm64",
+  "cve": "CVE-2026-2219",
+  "package": "dpkg",
+  "baseline": {
+    "image": "docker.io/library/node:22.0.0-bookworm-slim@sha256:50c9001eee06b3191944e72d87e3b72fb5380c5a8f70210cb0cbe28b2f708bba",
+    "package_version": "1.21.22",
+    "package_purl": "pkg:deb/debian/dpkg@1.21.22?arch=arm64&distro=debian-12&distro_name=bookworm",
+    "selected_cve_present": true,
+    "total_reported_vulnerabilities": 32,
+    "scan_sha256": "6a6ec70b0bd9d97afaad8ca62671831dd09f43d6943fc84eb27d09df0059b7c0"
+  },
+  "candidate": {
+    "image": "docker.io/library/node:22-bookworm-slim@sha256:bb1bfa8eeb0ecbb463fc52f1b689d147b73f53cc57ab6cf0d22eb27504e27070",
+    "package_version": "1.21.23",
+    "package_purl": "pkg:deb/debian/dpkg@1.21.23?arch=arm64&distro=debian-12&distro_name=bookworm",
+    "selected_cve_present": false,
+    "total_reported_vulnerabilities": 15,
+    "scan_sha256": "1993c563dc754d8eee879e4183e0a93bc6ca41216d83e49d03a74b8d1373ac19"
+  },
+  "scope": "Base-image inventory comparison; no application compatibility or deployment claim."
+}
